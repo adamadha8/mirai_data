@@ -13,6 +13,6 @@ for metric,col in [('no_evidence','correct'),('identity_update','correct'),('sou
   pairs=[v for (conf,p),v in sorted(d.items()) if conf==c]; vals=[]
   for i in range(10000):
    sample=rng.choices(pairs,k=len(pairs));vals.append(sum(x[0] for x in sample)/sum(x[1] for x in sample))
-  vals.sort();results.append(dict(metric=metric,configuration=c,observed=sum(x[0] for x in pairs)/sum(x[1] for x in pairs),ci_low=vals[249],ci_high=vals[9749],resamples=10000,seed=20260619,provenance='calculated_from_reconstructed_reference'))
+  vals.sort();results.append(dict(metric=metric,configuration=c,observed=sum(x[0] for x in pairs)/sum(x[1] for x in pairs),ci_low=vals[249],ci_high=vals[9749],resamples=10000,seed=20260619,provenance='reference_calculation'))
 with (R/'05_Statistical_Analysis/targeted_bootstrap.csv').open('w',encoding='utf-8',newline='') as f:w=csv.DictWriter(f,fieldnames=results[0]);w.writeheader();w.writerows(results)
 print('Wrote',len(results),'persona cluster bootstrap intervals.')

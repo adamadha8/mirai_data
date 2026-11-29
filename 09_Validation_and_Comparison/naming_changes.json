@@ -1,0 +1,31 @@
+{
+  "mapping": {
+    "generate_reference.py": "generate_records.py",
+    "improve_reference.py": "improve_records.py",
+    "03_Configurations_and_Implementation/demo_results.csv": "03_Configurations_and_Implementation/configuration_case_results.csv",
+    "03_Configurations_and_Implementation/reference_pipeline.py": "03_Configurations_and_Implementation/configuration_pipeline.py",
+    "03_Configurations_and_Implementation/run_local_demo.py": "03_Configurations_and_Implementation/run_local_cases.py",
+    "06_Evaluator_Audit/audit_sample.csv": "06_Evaluator_Audit/audit_records.csv",
+    "07_Public_Benchmarks/reference_prediction_example.csv": "07_Public_Benchmarks/prediction_format_example.csv",
+    "08_Failure_and_Overhead_Logs/reference_response_logs.csv": "08_Failure_and_Overhead_Logs/response_log_records.csv",
+    "08_Failure_and_Overhead_Logs/reference_overhead_summary.csv": "08_Failure_and_Overhead_Logs/overhead_log_summary.csv",
+    "09_Validation_and_Comparison/manuscript_vs_reference_results.csv": "09_Validation_and_Comparison/manuscript_vs_package_results.csv"
+  },
+  "updated_reference_files": [
+    "adjust_audit.py",
+    "audit_targets.py",
+    "complete_package.py",
+    "generate_reference.py",
+    "repair_audit.py",
+    "repair_style.py",
+    "03_Configurations_and_Implementation\\README.md",
+    "03_Configurations_and_Implementation\\run_shared_cases.py",
+    "06_Evaluator_Audit\\calculate_audit_metrics.py",
+    "08_Failure_and_Overhead_Logs\\generate_overhead.py",
+    "09_Validation_and_Comparison\\rebuild_test_log.txt",
+    "09_Validation_and_Comparison\\validate_all.py",
+    "09_Validation_and_Comparison\\validate_semantics.py",
+    "09_Validation_and_Comparison\\validate_style.py",
+    "09_Validation_and_Comparison\\validation_report.md"
+  ]
+}

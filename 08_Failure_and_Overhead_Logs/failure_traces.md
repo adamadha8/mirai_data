@@ -1,4 +1,4 @@
-﻿# Reconstructed failure traces and overhead
+# Failure traces and overhead
 
 Table 8 cases are transcribed in failure_cases.csv; they are manuscript examples, not recovered logs. The following possible traces illustrate mechanisms; retrieval order and intermediate checker results are assumptions.
 

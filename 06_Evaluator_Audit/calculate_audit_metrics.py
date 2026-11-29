@@ -1,7 +1,7 @@
 ﻿from pathlib import Path
 import csv
 p=Path(__file__).resolve().parent
-with (p/'audit_sample.csv').open(encoding='utf-8',newline='') as f:r=list(csv.DictReader(f))
+with (p/'audit_records.csv').open(encoding='utf-8',newline='') as f:r=list(csv.DictReader(f))
 n=len(r)
 for dim in ('claim','style'):
  a='evaluator_a_'+dim;b='evaluator_b_'+dim;t='adjudicated_'+dim;checker='parser_claim' if dim=='claim' else 'checker_style'

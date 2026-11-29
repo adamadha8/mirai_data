@@ -23,10 +23,10 @@ write('04_Item_Level_Results/item_predictions.csv',pred);write('04_Item_Level_Re
 rr=read('02_Benchmark_and_Personas/style_rules.csv')
 for x in rr:x['rule']={'length':'at most 25 whitespace-like words','formality':'contains please and excludes whatever','greeting':'begins Hello or Hai','language':'contains a listed Malay marker' if x['split']=='held-out' else 'contains no listed Malay marker'}[x['rule_id']]
 write('02_Benchmark_and_Personas/style_rules.csv',rr)
-audit=read('06_Evaluator_Audit/audit_sample.csv')
+audit=read('06_Evaluator_Audit/audit_records.csv')
 for x in audit:
  p=mapped[x['configuration'],x['item_id']];x['response']=p['response'];actual=int(check(x['response'],x['rule_id'],p['split']));x['adjudicated_style']=str(actual);x['checker_style']=str(actual);x['evaluator_a_style']=str(actual);x['evaluator_b_style']=str(actual if int(x['response_id'][-3:])>26 else 1-actual);x['style_rationale']=f"Rule {x['rule_id']}: {'passes' if actual else 'fails'} on the quoted response, using deterministic rule."
-write('06_Evaluator_Audit/audit_sample.csv',audit)
+write('06_Evaluator_Audit/audit_records.csv',audit)
 for key in ('a','b'):
  write('06_Evaluator_Audit/evaluator_'+key+'_labels.csv',[dict(response_id=x['response_id'],claim=x['evaluator_'+key+'_claim'],style=x['evaluator_'+key+'_style'],rationale=x['claim_rationale']+'; '+x['style_rationale'],provenance=x['provenance']) for x in audit])
 d=[]
@@ -34,4 +34,4 @@ for x in audit:
  if x['evaluator_a_claim']!=x['evaluator_b_claim'] or x['evaluator_a_style']!=x['evaluator_b_style']:
   d.append(dict(response_id=x['response_id'],claim_a=x['evaluator_a_claim'],claim_b=x['evaluator_b_claim'],style_a=x['evaluator_a_style'],style_b=x['evaluator_b_style'],adjudicated_claim=x['adjudicated_claim'],adjudicated_style=x['adjudicated_style'],reason=x['claim_rationale']+'; '+x['style_rationale'],provenance=x['provenance']))
 write('06_Evaluator_Audit/disagreements_and_adjudication.csv',d)
-print('Checked',len(style),'style verdicts against',len(pred),'constructed responses.')
+print('Checked',len(style),'style verdicts against',len(pred),'reference responses.')

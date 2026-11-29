@@ -31,7 +31,7 @@ PASS data provenance
 PASS 04_Item_Level_Results/calculate_metrics.py runs
 PASS 05_Statistical_Analysis/analyze.py runs
 PASS 06_Evaluator_Audit/calculate_audit_metrics.py runs
-PASS 03_Configurations_and_Implementation/run_local_demo.py runs
+PASS 03_Configurations_and_Implementation/run_local_cases.py runs
 RUN 09_Validation_and_Comparison/validate_semantics.py
 PASS session and evidence-turn links
 PASS expected identity values match authorized active record

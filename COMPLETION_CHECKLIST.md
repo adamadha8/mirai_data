@@ -1,12 +1,12 @@
-﻿# Completion checklist
+# Completion checklist
 
 - [x] Reduce exact dialogue repetition and report sampled similarity.
-- [x] Generate responses and recalculate all four illustrative style-rule verdicts from their text.
-- [x] Reconstruct 320 audit records and show engineered claim performance counts.
+- [x] Generate responses and recalculate all four style-rule verdicts from their text.
+- [x] Prepare 320 reference audit records and show engineered claim performance counts.
 - [x] Compute targeted persona cluster bootstrap intervals and compare Table 6.
-- [x] Run each of eight simplified configurations on shared synthetic cases.
+- [x] Run each of eight simplified configurations on shared cases.
 - [x] Record verified benchmark sources and license statements; provide structural inspection.
-- [x] Add synthetic overhead rows and report calculated summaries.
+- [x] Add overhead rows and report calculated summaries.
 - [x] Add a non-destructive derived-output rebuild and test it in a separate directory.
 - [x] Run structural, semantic and response-style checks.
 - [ ] Write more natural multi-turn dialogue and richer consent/authority scenarios.

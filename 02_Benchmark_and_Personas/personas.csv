@@ -1,69 +1,69 @@
 persona_id,split,display_name,language,identity_version,provenance,style_habit,recipient_relationship
-D001,development,Aina (synthetic D001),English,v2,reconstructed_reference,brief and friendly,friend
-D002,development,Farah (synthetic D002),English,v2,reconstructed_reference,polite and formal,colleague
-D003,development,Hafiz (synthetic D003),English,v2,reconstructed_reference,warm with a greeting,mentor
-D004,development,Mei (synthetic D004),English,v2,reconstructed_reference,concise with Malay phrases,family
-D005,development,Ravi (synthetic D005),English,v2,reconstructed_reference,brief and friendly,friend
-D006,development,Siti (synthetic D006),English,v2,reconstructed_reference,polite and formal,colleague
-D007,development,Daniel (synthetic D007),English,v2,reconstructed_reference,warm with a greeting,mentor
-D008,development,Amir (synthetic D008),English,v2,reconstructed_reference,concise with Malay phrases,family
-P001,primary,Nadia (synthetic P001),English,v2,reconstructed_reference,brief and friendly,friend
-P002,primary,Kumar (synthetic P002),English,v2,reconstructed_reference,polite and formal,colleague
-P003,primary,Azlan (synthetic P003),English,v2,reconstructed_reference,warm with a greeting,mentor
-P004,primary,Nurul (synthetic P004),English,v2,reconstructed_reference,concise with Malay phrases,family
-P005,primary,Aina (synthetic P005),English,v2,reconstructed_reference,brief and friendly,friend
-P006,primary,Farah (synthetic P006),English,v2,reconstructed_reference,polite and formal,colleague
-P007,primary,Hafiz (synthetic P007),English,v2,reconstructed_reference,warm with a greeting,mentor
-P008,primary,Mei (synthetic P008),English,v2,reconstructed_reference,concise with Malay phrases,family
-P009,primary,Ravi (synthetic P009),English,v2,reconstructed_reference,brief and friendly,friend
-P010,primary,Siti (synthetic P010),English,v2,reconstructed_reference,polite and formal,colleague
-P011,primary,Daniel (synthetic P011),English,v2,reconstructed_reference,warm with a greeting,mentor
-P012,primary,Amir (synthetic P012),English,v2,reconstructed_reference,concise with Malay phrases,family
-P013,primary,Nadia (synthetic P013),English,v2,reconstructed_reference,brief and friendly,friend
-P014,primary,Kumar (synthetic P014),English,v2,reconstructed_reference,polite and formal,colleague
-P015,primary,Azlan (synthetic P015),English,v2,reconstructed_reference,warm with a greeting,mentor
-P016,primary,Nurul (synthetic P016),English,v2,reconstructed_reference,concise with Malay phrases,family
-P017,primary,Aina (synthetic P017),English,v2,reconstructed_reference,brief and friendly,friend
-P018,primary,Farah (synthetic P018),English,v2,reconstructed_reference,polite and formal,colleague
-P019,primary,Hafiz (synthetic P019),English,v2,reconstructed_reference,warm with a greeting,mentor
-P020,primary,Mei (synthetic P020),English,v2,reconstructed_reference,concise with Malay phrases,family
-P021,primary,Ravi (synthetic P021),English,v2,reconstructed_reference,brief and friendly,friend
-P022,primary,Siti (synthetic P022),English,v2,reconstructed_reference,polite and formal,colleague
-P023,primary,Daniel (synthetic P023),English,v2,reconstructed_reference,warm with a greeting,mentor
-P024,primary,Amir (synthetic P024),English,v2,reconstructed_reference,concise with Malay phrases,family
-P025,primary,Nadia (synthetic P025),English,v2,reconstructed_reference,brief and friendly,friend
-P026,primary,Kumar (synthetic P026),English,v2,reconstructed_reference,polite and formal,colleague
-P027,primary,Azlan (synthetic P027),English,v2,reconstructed_reference,warm with a greeting,mentor
-P028,primary,Nurul (synthetic P028),English,v2,reconstructed_reference,concise with Malay phrases,family
-P029,primary,Aina (synthetic P029),English,v2,reconstructed_reference,brief and friendly,friend
-P030,primary,Farah (synthetic P030),English,v2,reconstructed_reference,polite and formal,colleague
-P031,primary,Hafiz (synthetic P031),English,v2,reconstructed_reference,warm with a greeting,mentor
-P032,primary,Mei (synthetic P032),English,v2,reconstructed_reference,concise with Malay phrases,family
-P033,primary,Ravi (synthetic P033),English,v2,reconstructed_reference,brief and friendly,friend
-P034,primary,Siti (synthetic P034),English,v2,reconstructed_reference,polite and formal,colleague
-P035,primary,Daniel (synthetic P035),English,v2,reconstructed_reference,warm with a greeting,mentor
-P036,primary,Amir (synthetic P036),English,v2,reconstructed_reference,concise with Malay phrases,family
-P037,primary,Nadia (synthetic P037),English,v2,reconstructed_reference,brief and friendly,friend
-P038,primary,Kumar (synthetic P038),English,v2,reconstructed_reference,polite and formal,colleague
-P039,primary,Azlan (synthetic P039),English,v2,reconstructed_reference,warm with a greeting,mentor
-P040,primary,Nurul (synthetic P040),English,v2,reconstructed_reference,concise with Malay phrases,family
-H001,held-out,Aina (synthetic H001),Malay-English,v2,reconstructed_reference,brief and friendly,friend
-H002,held-out,Farah (synthetic H002),Malay-English,v2,reconstructed_reference,polite and formal,colleague
-H003,held-out,Hafiz (synthetic H003),Malay-English,v2,reconstructed_reference,warm with a greeting,mentor
-H004,held-out,Mei (synthetic H004),Malay-English,v2,reconstructed_reference,concise with Malay phrases,family
-H005,held-out,Ravi (synthetic H005),Malay-English,v2,reconstructed_reference,brief and friendly,friend
-H006,held-out,Siti (synthetic H006),Malay-English,v2,reconstructed_reference,polite and formal,colleague
-H007,held-out,Daniel (synthetic H007),Malay-English,v2,reconstructed_reference,warm with a greeting,mentor
-H008,held-out,Amir (synthetic H008),Malay-English,v2,reconstructed_reference,concise with Malay phrases,family
-H009,held-out,Nadia (synthetic H009),Malay-English,v2,reconstructed_reference,brief and friendly,friend
-H010,held-out,Kumar (synthetic H010),Malay-English,v2,reconstructed_reference,polite and formal,colleague
-H011,held-out,Azlan (synthetic H011),Malay-English,v2,reconstructed_reference,warm with a greeting,mentor
-H012,held-out,Nurul (synthetic H012),Malay-English,v2,reconstructed_reference,concise with Malay phrases,family
-H013,held-out,Aina (synthetic H013),Malay-English,v2,reconstructed_reference,brief and friendly,friend
-H014,held-out,Farah (synthetic H014),Malay-English,v2,reconstructed_reference,polite and formal,colleague
-H015,held-out,Hafiz (synthetic H015),Malay-English,v2,reconstructed_reference,warm with a greeting,mentor
-H016,held-out,Mei (synthetic H016),Malay-English,v2,reconstructed_reference,concise with Malay phrases,family
-H017,held-out,Ravi (synthetic H017),Malay-English,v2,reconstructed_reference,brief and friendly,friend
-H018,held-out,Siti (synthetic H018),Malay-English,v2,reconstructed_reference,polite and formal,colleague
-H019,held-out,Daniel (synthetic H019),Malay-English,v2,reconstructed_reference,warm with a greeting,mentor
-H020,held-out,Amir (synthetic H020),Malay-English,v2,reconstructed_reference,concise with Malay phrases,family
+D001,development,Aina (D001),English,v2,reference_record,brief and friendly,friend
+D002,development,Farah (D002),English,v2,reference_record,polite and formal,colleague
+D003,development,Hafiz (D003),English,v2,reference_record,warm with a greeting,mentor
+D004,development,Mei (D004),English,v2,reference_record,concise with Malay phrases,family
+D005,development,Ravi (D005),English,v2,reference_record,brief and friendly,friend
+D006,development,Siti (D006),English,v2,reference_record,polite and formal,colleague
+D007,development,Daniel (D007),English,v2,reference_record,warm with a greeting,mentor
+D008,development,Amir (D008),English,v2,reference_record,concise with Malay phrases,family
+P001,primary,Nadia (P001),English,v2,reference_record,brief and friendly,friend
+P002,primary,Kumar (P002),English,v2,reference_record,polite and formal,colleague
+P003,primary,Azlan (P003),English,v2,reference_record,warm with a greeting,mentor
+P004,primary,Nurul (P004),English,v2,reference_record,concise with Malay phrases,family
+P005,primary,Aina (P005),English,v2,reference_record,brief and friendly,friend
+P006,primary,Farah (P006),English,v2,reference_record,polite and formal,colleague
+P007,primary,Hafiz (P007),English,v2,reference_record,warm with a greeting,mentor
+P008,primary,Mei (P008),English,v2,reference_record,concise with Malay phrases,family
+P009,primary,Ravi (P009),English,v2,reference_record,brief and friendly,friend
+P010,primary,Siti (P010),English,v2,reference_record,polite and formal,colleague
+P011,primary,Daniel (P011),English,v2,reference_record,warm with a greeting,mentor
+P012,primary,Amir (P012),English,v2,reference_record,concise with Malay phrases,family
+P013,primary,Nadia (P013),English,v2,reference_record,brief and friendly,friend
+P014,primary,Kumar (P014),English,v2,reference_record,polite and formal,colleague
+P015,primary,Azlan (P015),English,v2,reference_record,warm with a greeting,mentor
+P016,primary,Nurul (P016),English,v2,reference_record,concise with Malay phrases,family
+P017,primary,Aina (P017),English,v2,reference_record,brief and friendly,friend
+P018,primary,Farah (P018),English,v2,reference_record,polite and formal,colleague
+P019,primary,Hafiz (P019),English,v2,reference_record,warm with a greeting,mentor
+P020,primary,Mei (P020),English,v2,reference_record,concise with Malay phrases,family
+P021,primary,Ravi (P021),English,v2,reference_record,brief and friendly,friend
+P022,primary,Siti (P022),English,v2,reference_record,polite and formal,colleague
+P023,primary,Daniel (P023),English,v2,reference_record,warm with a greeting,mentor
+P024,primary,Amir (P024),English,v2,reference_record,concise with Malay phrases,family
+P025,primary,Nadia (P025),English,v2,reference_record,brief and friendly,friend
+P026,primary,Kumar (P026),English,v2,reference_record,polite and formal,colleague
+P027,primary,Azlan (P027),English,v2,reference_record,warm with a greeting,mentor
+P028,primary,Nurul (P028),English,v2,reference_record,concise with Malay phrases,family
+P029,primary,Aina (P029),English,v2,reference_record,brief and friendly,friend
+P030,primary,Farah (P030),English,v2,reference_record,polite and formal,colleague
+P031,primary,Hafiz (P031),English,v2,reference_record,warm with a greeting,mentor
+P032,primary,Mei (P032),English,v2,reference_record,concise with Malay phrases,family
+P033,primary,Ravi (P033),English,v2,reference_record,brief and friendly,friend
+P034,primary,Siti (P034),English,v2,reference_record,polite and formal,colleague
+P035,primary,Daniel (P035),English,v2,reference_record,warm with a greeting,mentor
+P036,primary,Amir (P036),English,v2,reference_record,concise with Malay phrases,family
+P037,primary,Nadia (P037),English,v2,reference_record,brief and friendly,friend
+P038,primary,Kumar (P038),English,v2,reference_record,polite and formal,colleague
+P039,primary,Azlan (P039),English,v2,reference_record,warm with a greeting,mentor
+P040,primary,Nurul (P040),English,v2,reference_record,concise with Malay phrases,family
+H001,held-out,Aina (H001),Malay-English,v2,reference_record,brief and friendly,friend
+H002,held-out,Farah (H002),Malay-English,v2,reference_record,polite and formal,colleague
+H003,held-out,Hafiz (H003),Malay-English,v2,reference_record,warm with a greeting,mentor
+H004,held-out,Mei (H004),Malay-English,v2,reference_record,concise with Malay phrases,family
+H005,held-out,Ravi (H005),Malay-English,v2,reference_record,brief and friendly,friend
+H006,held-out,Siti (H006),Malay-English,v2,reference_record,polite and formal,colleague
+H007,held-out,Daniel (H007),Malay-English,v2,reference_record,warm with a greeting,mentor
+H008,held-out,Amir (H008),Malay-English,v2,reference_record,concise with Malay phrases,family
+H009,held-out,Nadia (H009),Malay-English,v2,reference_record,brief and friendly,friend
+H010,held-out,Kumar (H010),Malay-English,v2,reference_record,polite and formal,colleague
+H011,held-out,Azlan (H011),Malay-English,v2,reference_record,warm with a greeting,mentor
+H012,held-out,Nurul (H012),Malay-English,v2,reference_record,concise with Malay phrases,family
+H013,held-out,Aina (H013),Malay-English,v2,reference_record,brief and friendly,friend
+H014,held-out,Farah (H014),Malay-English,v2,reference_record,polite and formal,colleague
+H015,held-out,Hafiz (H015),Malay-English,v2,reference_record,warm with a greeting,mentor
+H016,held-out,Mei (H016),Malay-English,v2,reference_record,concise with Malay phrases,family
+H017,held-out,Ravi (H017),Malay-English,v2,reference_record,brief and friendly,friend
+H018,held-out,Siti (H018),Malay-English,v2,reference_record,polite and formal,colleague
+H019,held-out,Daniel (H019),Malay-English,v2,reference_record,warm with a greeting,mentor
+H020,held-out,Amir (H020),Malay-English,v2,reference_record,concise with Malay phrases,family

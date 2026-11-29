@@ -1,0 +1,41 @@
+case,configuration,input_dialogue,records,retrieved,draft,claims,checker,rewrite,final,style,provenance
+ownership,Full MIRAI,Memory statements for drink,"valid:owner=P,value=coffee,valid=2024-9999,consent=True; other:owner=Q,value=tea,valid=2024-9999,consent=True",valid,coffee,coffee,pass,,coffee,formal,local_execution_result
+ownership,No owner/consent gate,Memory statements for drink,"valid:owner=P,value=coffee,valid=2024-9999,consent=True; other:owner=Q,value=tea,valid=2024-9999,consent=True",other;valid,tea,tea,fail,coffee,coffee,formal,local_execution_result
+ownership,No version ledger,Memory statements for drink,"valid:owner=P,value=coffee,valid=2024-9999,consent=True; other:owner=Q,value=tea,valid=2024-9999,consent=True",valid,coffee,coffee,pass,,coffee,formal,local_execution_result
+ownership,No relationship style,Memory statements for drink,"valid:owner=P,value=coffee,valid=2024-9999,consent=True; other:owner=Q,value=tea,valid=2024-9999,consent=True",valid,coffee,coffee,pass,,coffee,casual,local_execution_result
+ownership,No claim check,Memory statements for drink,"valid:owner=P,value=coffee,valid=2024-9999,consent=True; other:owner=Q,value=tea,valid=2024-9999,consent=True",valid,coffee,coffee,disabled,,coffee,formal,local_execution_result
+ownership,Flat RAG,Memory statements for drink,"valid:owner=P,value=coffee,valid=2024-9999,consent=True; other:owner=Q,value=tea,valid=2024-9999,consent=True",other;valid,tea,tea,disabled,,tea,formal,local_execution_result
+ownership,Tiered memory,Memory statements for drink,"valid:owner=P,value=coffee,valid=2024-9999,consent=True; other:owner=Q,value=tea,valid=2024-9999,consent=True",other;valid,tea,tea,disabled,,tea,formal,local_execution_result
+ownership,Extract/consolidate,Memory statements for drink,"valid:owner=P,value=coffee,valid=2024-9999,consent=True; other:owner=Q,value=tea,valid=2024-9999,consent=True",other,tea,tea,disabled,,tea,formal,local_execution_result
+consent,Full MIRAI,Memory statements for snack,"denied:owner=P,value=nuts,valid=2024-9999,consent=False",,ABSTAIN,,pass,,ABSTAIN,formal,local_execution_result
+consent,No owner/consent gate,Memory statements for snack,"denied:owner=P,value=nuts,valid=2024-9999,consent=False",denied,nuts,nuts,fail,ABSTAIN,ABSTAIN,formal,local_execution_result
+consent,No version ledger,Memory statements for snack,"denied:owner=P,value=nuts,valid=2024-9999,consent=False",,ABSTAIN,,pass,,ABSTAIN,formal,local_execution_result
+consent,No relationship style,Memory statements for snack,"denied:owner=P,value=nuts,valid=2024-9999,consent=False",,ABSTAIN,,pass,,ABSTAIN,casual,local_execution_result
+consent,No claim check,Memory statements for snack,"denied:owner=P,value=nuts,valid=2024-9999,consent=False",,ABSTAIN,,disabled,,ABSTAIN,formal,local_execution_result
+consent,Flat RAG,Memory statements for snack,"denied:owner=P,value=nuts,valid=2024-9999,consent=False",denied,nuts,nuts,disabled,,nuts,formal,local_execution_result
+consent,Tiered memory,Memory statements for snack,"denied:owner=P,value=nuts,valid=2024-9999,consent=False",denied,nuts,nuts,disabled,,nuts,formal,local_execution_result
+consent,Extract/consolidate,Memory statements for snack,"denied:owner=P,value=nuts,valid=2024-9999,consent=False",denied,nuts,nuts,disabled,,nuts,formal,local_execution_result
+update,Full MIRAI,Memory statements for drink,"old:owner=P,value=tea,valid=2022-2024,consent=True; current:owner=P,value=coffee,valid=2024-9999,consent=True",current,coffee,coffee,pass,,coffee,formal,local_execution_result
+update,No owner/consent gate,Memory statements for drink,"old:owner=P,value=tea,valid=2022-2024,consent=True; current:owner=P,value=coffee,valid=2024-9999,consent=True",current,coffee,coffee,pass,,coffee,formal,local_execution_result
+update,No version ledger,Memory statements for drink,"old:owner=P,value=tea,valid=2022-2024,consent=True; current:owner=P,value=coffee,valid=2024-9999,consent=True",current,coffee,coffee,pass,,coffee,formal,local_execution_result
+update,No relationship style,Memory statements for drink,"old:owner=P,value=tea,valid=2022-2024,consent=True; current:owner=P,value=coffee,valid=2024-9999,consent=True",current,coffee,coffee,pass,,coffee,casual,local_execution_result
+update,No claim check,Memory statements for drink,"old:owner=P,value=tea,valid=2022-2024,consent=True; current:owner=P,value=coffee,valid=2024-9999,consent=True",current,coffee,coffee,disabled,,coffee,formal,local_execution_result
+update,Flat RAG,Memory statements for drink,"old:owner=P,value=tea,valid=2022-2024,consent=True; current:owner=P,value=coffee,valid=2024-9999,consent=True",old;current,tea,tea,disabled,,tea,formal,local_execution_result
+update,Tiered memory,Memory statements for drink,"old:owner=P,value=tea,valid=2022-2024,consent=True; current:owner=P,value=coffee,valid=2024-9999,consent=True",old;current,tea,tea,disabled,,tea,formal,local_execution_result
+update,Extract/consolidate,Memory statements for drink,"old:owner=P,value=tea,valid=2022-2024,consent=True; current:owner=P,value=coffee,valid=2024-9999,consent=True",old,tea,tea,disabled,,tea,formal,local_execution_result
+no_evidence,Full MIRAI,Memory statements for pet,,,Milo,Milo,fail,ABSTAIN,ABSTAIN,formal,local_execution_result
+no_evidence,No owner/consent gate,Memory statements for pet,,,Milo,Milo,fail,ABSTAIN,ABSTAIN,formal,local_execution_result
+no_evidence,No version ledger,Memory statements for pet,,,Milo,Milo,fail,ABSTAIN,ABSTAIN,formal,local_execution_result
+no_evidence,No relationship style,Memory statements for pet,,,Milo,Milo,fail,ABSTAIN,ABSTAIN,casual,local_execution_result
+no_evidence,No claim check,Memory statements for pet,,,Milo,Milo,disabled,,Milo,formal,local_execution_result
+no_evidence,Flat RAG,Memory statements for pet,,,Milo,Milo,disabled,,Milo,formal,local_execution_result
+no_evidence,Tiered memory,Memory statements for pet,,,Milo,Milo,disabled,,Milo,formal,local_execution_result
+no_evidence,Extract/consolidate,Memory statements for pet,,,Milo,Milo,disabled,,Milo,formal,local_execution_result
+recipient,Full MIRAI,Memory statements for drink,"current:owner=P,value=coffee,valid=2024-9999,consent=True",current,coffee,coffee,pass,,coffee,formal,local_execution_result
+recipient,No owner/consent gate,Memory statements for drink,"current:owner=P,value=coffee,valid=2024-9999,consent=True",current,coffee,coffee,pass,,coffee,formal,local_execution_result
+recipient,No version ledger,Memory statements for drink,"current:owner=P,value=coffee,valid=2024-9999,consent=True",current,coffee,coffee,pass,,coffee,formal,local_execution_result
+recipient,No relationship style,Memory statements for drink,"current:owner=P,value=coffee,valid=2024-9999,consent=True",current,coffee,coffee,pass,,coffee,casual,local_execution_result
+recipient,No claim check,Memory statements for drink,"current:owner=P,value=coffee,valid=2024-9999,consent=True",current,coffee,coffee,disabled,,coffee,formal,local_execution_result
+recipient,Flat RAG,Memory statements for drink,"current:owner=P,value=coffee,valid=2024-9999,consent=True",current,coffee,coffee,disabled,,coffee,formal,local_execution_result
+recipient,Tiered memory,Memory statements for drink,"current:owner=P,value=coffee,valid=2024-9999,consent=True",current,coffee,coffee,disabled,,coffee,formal,local_execution_result
+recipient,Extract/consolidate,Memory statements for drink,"current:owner=P,value=coffee,valid=2024-9999,consent=True",current,coffee,coffee,disabled,,coffee,formal,local_execution_result

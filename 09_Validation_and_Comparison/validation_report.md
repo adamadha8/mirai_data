@@ -17,6 +17,6 @@
 - PASS 04_Item_Level_Results/calculate_metrics.py runs
 - PASS 05_Statistical_Analysis/analyze.py runs
 - PASS 06_Evaluator_Audit/calculate_audit_metrics.py runs
-- PASS 03_Configurations_and_Implementation/run_local_demo.py runs
+- PASS 03_Configurations_and_Implementation/run_local_cases.py runs
 
 These checks establish internal consistency only, not fidelity to the original records. Timing rows and original evaluator records were not provided. See reproducibility gaps.

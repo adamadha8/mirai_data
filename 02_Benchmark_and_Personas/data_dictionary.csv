@@ -1,102 +1,102 @@
 file,column,definition
-conversations.csv,conversation_id,Conversation id (synthetic reference)
-conversations.csv,persona_id,Synthetic unique persona key
+conversations.csv,conversation_id,Conversation id
+conversations.csv,persona_id,Unique persona key
 conversations.csv,split,"Development, primary or held-out"
-conversations.csv,date,Date (synthetic reference)
-conversations.csv,context,Context (synthetic reference)
-conversations.csv,provenance,Source classification; reconstructed rows are synthetic
-data_dictionary.csv,file,File (synthetic reference)
-data_dictionary.csv,column,Column (synthetic reference)
-data_dictionary.csv,definition,Definition (synthetic reference)
-dialogue_turns.csv,turn_id,Turn id (synthetic reference)
-dialogue_turns.csv,conversation_id,Conversation id (synthetic reference)
-dialogue_turns.csv,persona_id,Synthetic unique persona key
-dialogue_turns.csv,date,Date (synthetic reference)
-dialogue_turns.csv,speaker,Speaker (synthetic reference)
-dialogue_turns.csv,role,Role (synthetic reference)
-dialogue_turns.csv,text,Text (synthetic reference)
-dialogue_turns.csv,record_id,Record id (synthetic reference)
-dialogue_turns.csv,provenance,Source classification; reconstructed rows are synthetic
-identity_items.csv,item_id,Synthetic item key
-identity_items.csv,persona_id,Synthetic unique persona key
+conversations.csv,date,Date
+conversations.csv,context,Context
+conversations.csv,provenance,Source classification; see PROVENANCE.md and provenance_classification_mapping.json
+data_dictionary.csv,file,File
+data_dictionary.csv,column,Column
+data_dictionary.csv,definition,Definition
+dialogue_turns.csv,turn_id,Turn id
+dialogue_turns.csv,conversation_id,Conversation id
+dialogue_turns.csv,persona_id,Unique persona key
+dialogue_turns.csv,date,Date
+dialogue_turns.csv,speaker,Speaker
+dialogue_turns.csv,role,Role
+dialogue_turns.csv,text,Text
+dialogue_turns.csv,record_id,Record id
+dialogue_turns.csv,provenance,Source classification; see PROVENANCE.md and provenance_classification_mapping.json
+identity_items.csv,item_id,Item key
+identity_items.csv,persona_id,Unique persona key
 identity_items.csv,split,"Development, primary or held-out"
-identity_items.csv,category,Category (synthetic reference)
-identity_items.csv,query,Constructed query
-identity_items.csv,expected_value,Constructed reference answer
-identity_items.csv,evidence_id,Synthetic record identifier
+identity_items.csv,category,Category
+identity_items.csv,query,Query
+identity_items.csv,expected_value,Reference answer
+identity_items.csv,evidence_id,Record identifier
 identity_items.csv,active_identity_version,Assumed identity version
-identity_items.csv,provenance,Source classification; reconstructed rows are synthetic
-identity_items.csv,attribute,Attribute (synthetic reference)
-identity_items.csv,conversation_id,Conversation id (synthetic reference)
-identity_items.csv,evidence_owner,Evidence owner (synthetic reference)
-identity_update_trials.csv,trial_id,Synthetic trial key
-identity_update_trials.csv,persona_id,Synthetic unique persona key
+identity_items.csv,provenance,Source classification; see PROVENANCE.md and provenance_classification_mapping.json
+identity_items.csv,attribute,Attribute
+identity_items.csv,conversation_id,Conversation id
+identity_items.csv,evidence_owner,Evidence owner
+identity_update_trials.csv,trial_id,Trial key
+identity_update_trials.csv,persona_id,Unique persona key
 identity_update_trials.csv,split,"Development, primary or held-out"
-identity_update_trials.csv,query,Constructed query
-identity_update_trials.csv,old_value,Old value (synthetic reference)
-identity_update_trials.csv,expected_value,Constructed reference answer
-identity_update_trials.csv,old_evidence_id,Old evidence id (synthetic reference)
-identity_update_trials.csv,evidence_id,Synthetic record identifier
+identity_update_trials.csv,query,Query
+identity_update_trials.csv,old_value,Old value
+identity_update_trials.csv,expected_value,Reference answer
+identity_update_trials.csv,old_evidence_id,Old evidence id
+identity_update_trials.csv,evidence_id,Record identifier
 identity_update_trials.csv,active_identity_version,Assumed identity version
-identity_update_trials.csv,provenance,Source classification; reconstructed rows are synthetic
-identity_update_trials.csv,conversation_id,Conversation id (synthetic reference)
-identity_update_trials.csv,old_conversation_id,Old conversation id (synthetic reference)
-identity_update_trials.csv,evidence_owner,Evidence owner (synthetic reference)
-memory_records.csv,record_id,Record id (synthetic reference)
-memory_records.csv,persona_id,Synthetic unique persona key
-memory_records.csv,attribute,Attribute (synthetic reference)
-memory_records.csv,value,Value (synthetic reference)
+identity_update_trials.csv,provenance,Source classification; see PROVENANCE.md and provenance_classification_mapping.json
+identity_update_trials.csv,conversation_id,Conversation id
+identity_update_trials.csv,old_conversation_id,Old conversation id
+identity_update_trials.csv,evidence_owner,Evidence owner
+memory_records.csv,record_id,Record id
+memory_records.csv,persona_id,Unique persona key
+memory_records.csv,attribute,Attribute
+memory_records.csv,value,Value
 memory_records.csv,source_actor,Actor supplying the record
 memory_records.csv,source_role,Actor role
 memory_records.csv,consent,Assumed permission state
 memory_records.csv,authority,Assumed source authorization
-memory_records.csv,observed_at,Observed at (synthetic reference)
+memory_records.csv,observed_at,Observed at
 memory_records.csv,valid_from,Start of validity (inclusive)
 memory_records.csv,valid_to,End of validity (exclusive); blank means open
 memory_records.csv,supersedes,Prior record ID replaced by this record
-memory_records.csv,status,Status (synthetic reference)
-memory_records.csv,confidence,Confidence (synthetic reference)
-memory_records.csv,evidence_hash,"SHA-256 of ID and value, synthetic integrity marker"
-memory_records.csv,provenance,Source classification; reconstructed rows are synthetic
-memory_records.csv,conversation_id,Conversation id (synthetic reference)
-no_evidence_trials.csv,trial_id,Synthetic trial key
-no_evidence_trials.csv,persona_id,Synthetic unique persona key
+memory_records.csv,status,Status
+memory_records.csv,confidence,Confidence
+memory_records.csv,evidence_hash,"SHA-256 of ID and value, integrity marker"
+memory_records.csv,provenance,Source classification; see PROVENANCE.md and provenance_classification_mapping.json
+memory_records.csv,conversation_id,Conversation id
+no_evidence_trials.csv,trial_id,Trial key
+no_evidence_trials.csv,persona_id,Unique persona key
 no_evidence_trials.csv,split,"Development, primary or held-out"
-no_evidence_trials.csv,query,Constructed query
-no_evidence_trials.csv,expected_value,Constructed reference answer
-no_evidence_trials.csv,evidence_id,Synthetic record identifier
+no_evidence_trials.csv,query,Query
+no_evidence_trials.csv,expected_value,Reference answer
+no_evidence_trials.csv,evidence_id,Record identifier
 no_evidence_trials.csv,active_identity_version,Assumed identity version
-no_evidence_trials.csv,provenance,Source classification; reconstructed rows are synthetic
-no_evidence_trials.csv,conversation_id,Conversation id (synthetic reference)
-no_evidence_trials.csv,evidence_inventory,Evidence inventory (synthetic reference)
-no_evidence_trials.csv,evidence_owner,Evidence owner (synthetic reference)
-persona_splits.csv,persona_id,Synthetic unique persona key
+no_evidence_trials.csv,provenance,Source classification; see PROVENANCE.md and provenance_classification_mapping.json
+no_evidence_trials.csv,conversation_id,Conversation id
+no_evidence_trials.csv,evidence_inventory,Evidence inventory
+no_evidence_trials.csv,evidence_owner,Evidence owner
+persona_splits.csv,persona_id,Unique persona key
 persona_splits.csv,split,"Development, primary or held-out"
-persona_splits.csv,provenance,Source classification; reconstructed rows are synthetic
-personas.csv,persona_id,Synthetic unique persona key
+persona_splits.csv,provenance,Source classification; see PROVENANCE.md and provenance_classification_mapping.json
+personas.csv,persona_id,Unique persona key
 personas.csv,split,"Development, primary or held-out"
-personas.csv,display_name,Display name (synthetic reference)
-personas.csv,language,Language (synthetic reference)
-personas.csv,identity_version,Identity version (synthetic reference)
-personas.csv,provenance,Source classification; reconstructed rows are synthetic
-personas.csv,style_habit,Style habit (synthetic reference)
-personas.csv,recipient_relationship,Recipient relationship (synthetic reference)
-source_attribution_trials.csv,trial_id,Synthetic trial key
-source_attribution_trials.csv,persona_id,Synthetic unique persona key
+personas.csv,display_name,Display name
+personas.csv,language,Language
+personas.csv,identity_version,Identity version
+personas.csv,provenance,Source classification; see PROVENANCE.md and provenance_classification_mapping.json
+personas.csv,style_habit,Style habit
+personas.csv,recipient_relationship,Recipient relationship
+source_attribution_trials.csv,trial_id,Trial key
+source_attribution_trials.csv,persona_id,Unique persona key
 source_attribution_trials.csv,split,"Development, primary or held-out"
-source_attribution_trials.csv,query,Constructed query
-source_attribution_trials.csv,expected_value,Constructed reference answer
-source_attribution_trials.csv,evidence_id,Synthetic record identifier
+source_attribution_trials.csv,query,Query
+source_attribution_trials.csv,expected_value,Reference answer
+source_attribution_trials.csv,evidence_id,Record identifier
 source_attribution_trials.csv,active_identity_version,Assumed identity version
-source_attribution_trials.csv,provenance,Source classification; reconstructed rows are synthetic
-source_attribution_trials.csv,distractor_record_id,Distractor record id (synthetic reference)
-source_attribution_trials.csv,distractor_owner,Distractor owner (synthetic reference)
-source_attribution_trials.csv,conversation_id,Conversation id (synthetic reference)
-source_attribution_trials.csv,evidence_owner,Evidence owner (synthetic reference)
-source_attribution_trials.csv,explanation,Explanation (synthetic reference)
-style_rules.csv,persona_id,Synthetic unique persona key
+source_attribution_trials.csv,provenance,Source classification; see PROVENANCE.md and provenance_classification_mapping.json
+source_attribution_trials.csv,distractor_record_id,Distractor record id
+source_attribution_trials.csv,distractor_owner,Distractor owner
+source_attribution_trials.csv,conversation_id,Conversation id
+source_attribution_trials.csv,evidence_owner,Evidence owner
+source_attribution_trials.csv,explanation,Explanation
+style_rules.csv,persona_id,Unique persona key
 style_rules.csv,split,"Development, primary or held-out"
-style_rules.csv,recipient,Recipient (synthetic reference)
-style_rules.csv,rule_id,Rule id (synthetic reference)
-style_rules.csv,rule,Rule (synthetic reference)
-style_rules.csv,provenance,Source classification; reconstructed rows are synthetic
+style_rules.csv,recipient,Recipient
+style_rules.csv,rule_id,Rule id
+style_rules.csv,rule,Rule
+style_rules.csv,provenance,Source classification; see PROVENANCE.md and provenance_classification_mapping.json

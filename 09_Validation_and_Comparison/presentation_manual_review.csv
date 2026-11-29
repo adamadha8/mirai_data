@@ -1,0 +1,10 @@
+file,column,matching_cells,example,status
+01_Manuscript_Audit/assumptions_and_ambiguities.csv,assumption,1,first 40 reconstructed responses,"retained: unknown response, source or audit information"
+02_Benchmark_and_Personas/data_dictionary.csv,definition,10,Source classification; reconstructed rows are synthetic,"retained: unknown response, source or audit information"
+04_Item_Level_Results/no_evidence_results.csv,predicted_value,1154,invented detail,"retained: unknown response, source or audit information"
+04_Item_Level_Results/no_evidence_results.csv,response,1154,invented detail,"retained: unknown response, source or audit information"
+07_Public_Benchmarks/prediction_format_example.csv,example_id,1,SYNTHETIC-EXAMPLE-1,"retained: unknown response, source or audit information"
+07_Public_Benchmarks/prediction_format_example.csv,note,1,illustrative only; not official format or model output,"retained: unknown response, source or audit information"
+08_Failure_and_Overhead_Logs/response_log_records.csv,note,200,illustrative synthetic values; not measurements,"retained: unknown response, source or audit information"
+09_Validation_and_Comparison/additional_results.csv,assumptions,32,Synthetic assignment and assumed seed,"retained: unknown response, source or audit information"
+09_Validation_and_Comparison/table_6_comparison.csv,assumption,35,Synthetic allocation; assumed analysis seed 20260619,"retained: unknown response, source or audit information"

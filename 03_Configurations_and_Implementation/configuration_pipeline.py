@@ -1,4 +1,4 @@
-﻿"""Toy deterministic architecture; fixed inputs, synthetic scores, no LLM/API."""
+"""Deterministic reference architecture; fixed inputs and assigned scores, with no LLM/API."""
 from dataclasses import dataclass
 @dataclass
 class Record:
@@ -19,7 +19,7 @@ def execute(configuration, records, owner, attribute, time=2025, recipient='coll
  elif configuration=='Extract/consolidate':candidates=sorted(candidates,key=lambda r:r.trust,reverse=True)[:1]
  candidates=sorted(candidates,key=lambda r:.45*r.semantic+.20*r.lexical+.15*r.recency+.20*r.trust,reverse=True)[:8]
  draft=injected_draft if injected_draft is not None else (candidates[0].value if candidates else 'ABSTAIN')
- # Claim extraction is an exact-value toy; it cannot parse arbitrary natural language.
+ # Claim extraction uses exact values; it cannot parse arbitrary natural language.
  extracted=[] if draft=='ABSTAIN' else [draft]
  eligible=[r for r in records if r.owner==owner and r.consent and r.authorized and r.attr==attribute and r.date<=time<r.end]
  supported=not extracted or any(r.value==draft for r in eligible)

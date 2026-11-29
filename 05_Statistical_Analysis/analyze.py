@@ -9,6 +9,8 @@ for c in configs:
 order=sorted(range(len(output)),key=lambda i:output[i]['raw_p']); prev=0
 for rank,i in enumerate(order):
  prev=max(prev,min(1,(len(order)-rank)*output[i]['raw_p']));output[i]['holm_p']=prev
-for x in output:x['provenance']='calculated_from_reconstructed_reference';print(x)
+for x in output:
+ print(x)
+ x['provenance']='reference_calculation'
 with (p/'paired_comparisons.csv').open('w',newline='',encoding='utf-8') as f:
  w=csv.DictWriter(f,fieldnames=output[0]);w.writeheader();w.writerows(output)

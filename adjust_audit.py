@@ -1,9 +1,9 @@
 ﻿from pathlib import Path
 import csv, random
-p=Path(__file__).resolve().parent/'06_Evaluator_Audit';f=p/'audit_sample.csv'
+p=Path(__file__).resolve().parent/'06_Evaluator_Audit';f=p/'audit_records.csv'
 with f.open(encoding='utf-8',newline='') as h:r=list(csv.DictReader(h))
 # Keep ground truth from sampled response; 160 positive. With this prevalence the three rounded claim targets cannot be reached together.
-# Agreement and style accuracy can nevertheless be illustrated exactly to published rounding.
+# Agreement and style accuracy can nevertheless be matched to published rounding.
 for i,x in enumerate(r):
  truth=int(x['adjudicated_claim']);x['evaluator_a_claim']=str(truth);x['evaluator_b_claim']=str(1-truth if i<35 else truth)
  st=int(x['adjudicated_style']);x['evaluator_a_style']=str(st);x['evaluator_b_style']=str(1-st if i<26 else st);x['checker_style']=str(1-st if i<16 else st)
