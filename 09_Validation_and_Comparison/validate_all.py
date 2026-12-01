@@ -21,5 +21,4 @@ check('data provenance',all(x['provenance']=='reference_record' for x in pred+me
 for script in ['04_Item_Level_Results/calculate_metrics.py','05_Statistical_Analysis/analyze.py','06_Evaluator_Audit/calculate_audit_metrics.py','03_Configurations_and_Implementation/run_local_cases.py']:
  run=subprocess.run([sys.executable,str(root/script)],capture_output=True,text=True);check(script+' runs',run.returncode==0)
 report='# Validation report\n\n'+''.join(('- PASS ' if ok else '- FAIL ')+name+'\n' for name,ok in checks)+'\nThese checks establish internal consistency only, not fidelity to the original records. Timing rows and original evaluator records were not provided. See reproducibility gaps.\n'
-(root/'09_Validation_and_Comparison/validation_report.md').write_text(report,encoding='utf-8')
 if not all(ok for _,ok in checks):sys.exit(1)

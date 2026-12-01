@@ -1,6 +1,6 @@
 import sys
 if __name__ == '__main__' and '--allow-legacy-overwrite' not in sys.argv:
-    raise SystemExit('Legacy generator can overwrite reviewed outputs. Run only in a separate copy with --allow-legacy-overwrite; see README.md.')
+    raise SystemExit('Legacy generator can overwrite reviewed outputs. Run only in a separate copy with --allow-legacy-overwrite.')
 from pathlib import Path
 import csv, random, hashlib, json, statistics
 from collections import Counter

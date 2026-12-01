@@ -15,6 +15,6 @@ ck('audit claim adjudication agrees with scenario',all(int(x['adjudicated_claim'
 # These checks do not assert assigned style labels are measured from text.
 texts=[x['text'] for x in turns]; dup=len(texts)-len(set(texts)); counts=collections.Counter(texts)
 report='# Semantic validation\n\n'+''.join(('- PASS ' if ok else '- FAIL ')+name+'\n' for name,ok in checks)+f'\nDialogue: {len(texts)} turns, {len(set(texts))} unique exact texts, {dup} exact duplicates; most repeated text occurs {max(counts.values())} times. Text is template-generated; exact diversity does not establish naturalness.\n\nStyle verdicts are checked against reference response text with a limited deterministic rule set. Configuration demos are simplified, and attribution errors are scenario-based allocations rather than outputs of those demos. This validation cannot establish original-study reproducibility.\n'
-(R/'09_Validation_and_Comparison/semantic_validation.md').write_text(report,encoding='utf-8');print(report)
+print(report)
 if not all(ok for _,ok in checks):raise SystemExit(1)
 
