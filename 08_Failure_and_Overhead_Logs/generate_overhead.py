@@ -3,7 +3,7 @@ import csv,random,math,statistics
 R=Path(__file__).resolve().parent;path=R;rng=random.Random(20260619)
 rows=[]
 for conf,avg in [('Full MIRAI',2.74),('Flat RAG',1.86),('Tiered memory',2.08),('Extract/consolidate',2.21)]:
- for i in range(50):rows.append(dict(response_id=f'SYN-{conf[:3]}-{i+1:03}',configuration=conf,duration_seconds=round(avg*rng.uniform(.6,1.8),3),input_tokens=rng.randint(1700,3000),output_tokens=rng.randint(75,160),provenance='reference_record',note='Generated values; not measurements'))
+ for i in range(50):rows.append(dict(response_id=f'SYN-{conf[:3]}-{i+1:03}',configuration=conf,duration_seconds=round(avg*rng.uniform(.6,1.8),3),input_tokens=rng.randint(1700,3000),output_tokens=rng.randint(75,160),provenance='reference_record',note='Reference values; no observed measurements'))
 with (path/'response_log_records.csv').open('w',encoding='utf-8',newline='') as f:w=csv.DictWriter(f,fieldnames=rows[0]);w.writeheader();w.writerows(rows)
 out=[]
 for c in sorted({r['configuration'] for r in rows}):

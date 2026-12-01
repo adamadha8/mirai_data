@@ -1,5 +1,5 @@
 topic,reported,assumption,limitation
 Seed chronology,20260619; main runs 2025,reused as reference seed,chronology unexplained
-Held-out TP FP FN,F1 only,FP equals FN and TP rounded to target rate,one possible assignment; original counts unavailable
-Audit sampling,"40 per configuration, stratified",first 40 reference responses,strata unspecified; not true original sample
-Timing,Table 9 aggregate statistics,none generated,individual recorded values unavailable
+Held-out TP FP FN,F1 only,FP equals FN and TP rounded to target rate,Possible allocation; original counts unavailable
+Audit sampling,"40 per configuration, stratified",first 40 reference responses,Reference sample; original strata unspecified
+Timing,Table 9 aggregate statistics,none generated,Per-response measurements unavailable

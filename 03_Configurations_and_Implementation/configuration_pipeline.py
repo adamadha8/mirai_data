@@ -1,4 +1,4 @@
-"""Deterministic reference architecture; fixed inputs and assigned scores, with no LLM/API."""
+"""Deterministic reference pipeline; fixed inputs and scores, no LLM/API calls."""
 from dataclasses import dataclass
 @dataclass
 class Record:

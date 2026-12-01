@@ -14,7 +14,7 @@ ck('audit references correct response',all((x['configuration'],x['item_id']) in 
 ck('audit claim adjudication agrees with scenario',all(int(x['adjudicated_claim'])==int(pairs[x['configuration'],x['item_id']]['outcome']=='correct') for x in audit))
 # These checks do not assert assigned style labels are measured from text.
 texts=[x['text'] for x in turns]; dup=len(texts)-len(set(texts)); counts=collections.Counter(texts)
-report='# Semantic validation\n\n'+''.join(('- PASS ' if ok else '- FAIL ')+name+'\n' for name,ok in checks)+f'\nDialogue: {len(texts)} turns, {len(set(texts))} unique exact texts, {dup} exact duplicates; most repeated text occurs {max(counts.values())} times. Text is template-generated; exact diversity does not establish naturalness.\n\nStyle verdicts are checked against reference response text with a limited deterministic rule set. Configuration demos are simplified, and attribution errors are scenario-based allocations rather than outputs of those demos. This validation cannot establish original-study reproducibility.\n'
+report='# Semantic validation\n\n'+''.join(('- PASS ' if ok else '- FAIL ')+name+'\n' for name,ok in checks)+f'\nDialogue: {len(texts)} turns, {len(set(texts))} unique exact texts, {dup} exact duplicates; most repeated text occurs {max(counts.values())} times. Template-based text; diversity does not establish naturalness.\n\nStyle verdicts are checked against reference response text with a limited deterministic rule set. Configuration cases use simplified logic; attribution errors are scenario allocations. This validation cannot establish original-study reproducibility.\n'
 print(report)
 if not all(ok for _,ok in checks):raise SystemExit(1)
 
